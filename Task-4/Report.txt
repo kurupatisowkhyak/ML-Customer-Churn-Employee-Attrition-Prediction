@@ -1,0 +1,80 @@
+Task-4
+
+Final Predictions and Report
+
+1. Problem
+
+The objective of this project is to predict whether telecom customers are likely to 
+    leave the company (customer churn). This helps the company identify customers at risk 
+    and improve customer retention.
+
+2. Data
+
+The Telco Customer Churn dataset was used. It contains customer information, tenure,
+    contract details, internet services and billing information.
+
+The dataset was divided into 80% training data and 20% testing data.
+
+3. Method
+
+XGBoost was selected as the final model based on the comparison performed in Task-3.
+
+The following steps were performed:
+
+- Loaded and cleaned the dataset.
+- Converted TotalCharges into numeric format.
+- Created four new features.
+- Handled missing values using SimpleImputer.
+- Applied StandardScaler and OneHotEncoder.
+- Handled class imbalance using scale_pos_weight.
+- Trained the XGBoost model.
+- Evaluated the model on the held-out test data.
+- Saved the trained model using joblib.
+- Created predict_new.py to predict churn for new customers.
+
+4. Results
+
+Selected Model: XGBoost
+
+ROC-AUC: 0.8457
+
+F1 Score: 0.6333
+
+Confusion Matrix:
+    [[768 267]
+ [ 77 297]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.91      0.74      0.82      1035
+           1       0.53      0.79      0.63       374
+
+   macro avg       0.72      0.77      0.73      1409
+weighted avg       0.81      0.76      0.77      1409
+
+The model was saved as best_churn_model.pkl.
+
+The predict_new.py script generated customer churn probabilities and predictions. 
+    The results were saved in predictions.csv.
+
+5. Limitations
+
+- The model may not predict every customer correctly.
+- Customer behaviour can change over time.
+- Model performance depends on data quality.
+- Some customer satisfaction factors may not be available in the dataset.
+
+6. Recommendations
+
+- Provide attractive long-term contract offers.
+- Improve customer support.
+- Improve internet service quality.
+- Offer suitable plans based on customer spending.
+- Provide special retention offers to customers at risk of leaving.
+
+7. Conclusion
+
+The XGBoost model was trained and evaluated for customer churn prediction. The trained 
+    model was saved using joblib, and a Python script was developed to predict churn for
+    new customer records.
