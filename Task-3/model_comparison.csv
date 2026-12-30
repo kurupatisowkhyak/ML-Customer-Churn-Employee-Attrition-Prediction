@@ -1,0 +1,4 @@
+Model,ROC-AUC,F1 Score
+Logistic Regression,0.8412,0.6106
+Random Forest,0.843,0.6334
+XGBoost,0.8457,0.6333

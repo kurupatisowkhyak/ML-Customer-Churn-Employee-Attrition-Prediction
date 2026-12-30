@@ -1,0 +1,61 @@
+TASK-2: FEATURES AND BASELINE MODELS
+
+1. DATASET
+   Dataset Name: Telco Customer Churn
+   Total Records: 7043
+
+2. FEATURE ENGINEERING
+   Created four new features:
+
+3. TenureGroup
+
+4. SpendPerMonth
+
+5. ServiceCount
+
+6. HighMonthlyCharges
+
+7. DATA PREPROCESSING
+   Used ColumnTransformer and Pipeline.
+
+- Numerical missing values: Median Imputation
+- Categorical missing values: Most Frequent Imputation
+- Numerical features: StandardScaler
+- Categorical features: OneHotEncoder
+
+4. BASELINE MODELS
+   Trained the following models:
+
+5. Logistic Regression
+
+6. Random Forest
+
+7. Dummy Classifier (Bonus)
+
+8. MODEL EVALUATION
+   Used Stratified 5-Fold Cross-Validation.
+
+Evaluation Metrics:
+
+- ROC-AUC
+- F1 Score
+
+6. RESULTS
+
+Model CV ROC-AUC CV F1
+Logistic Regression 0.8457 0.5942
+Random Forest 0.8267 0.6128
+Dummy Classifier 0.5000 0.0000
+
+7. OBSERVATIONS
+
+- Logistic Regression achieved the highest ROC-AUC score of 0.8457.
+- Random Forest achieved the highest F1 score of 0.6128.
+- Dummy Classifier provided a baseline for comparison.
+- Both trained models performed better than the Dummy Classifier.
+
+8. CONCLUSION
+
+Feature engineering and data preprocessing were completed successfully.
+Three baseline models were trained and evaluated using 5-fold cross-validation.
+Logistic Regression achieved the best ROC-AUC, while Random Forest achieved the best F1 score.

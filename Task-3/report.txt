@@ -1,0 +1,84 @@
+Task-3
+XGBoost, Tuning and Model Comparison
+
+1. Objective
+
+The objective is to build and compare machine learning models to predict customer 
+    churn using the Telco Customer Churn dataset.
+
+2. Models Used
+
+- Logistic Regression
+- Random Forest
+- XGBoost
+
+3. Handling Imbalanced Data
+
+Class imbalance was handled using:
+
+- Class weights in Logistic Regression and Random Forest.
+- scale_pos_weight in XGBoost.
+
+4. Hyperparameter Tuning
+
+RandomizedSearchCV was used to tune Logistic Regression and Random Forest.
+
+- Cross-validation: 5-fold
+- Scoring metric: ROC-AUC
+- Search method: RandomizedSearchCV
+
+5. Model Comparison
+
+Model| ROC-AUC
+Logistic Regression| 0.8412
+Random Forest| 0.8430
+XGBoost| 0.8457
+
+XGBoost achieved the highest ROC-AUC score of 0.8457.
+
+6. ROC Curve
+
+A ROC curve was created to compare the performance of all three models.
+
+The XGBoost model achieved the highest ROC-AUC among the three models.
+
+Output file: ROC_Comparison.png
+
+7. Business Threshold Selection
+
+A classification threshold was selected using training cross-validation predictions to 
+    target at least 75% recall for churn customers.
+
+The selected threshold was evaluated on the test dataset.
+
+8. Feature Importance Analysis
+
+The top five important features from the best model (XGBoost) are:
+
+1. Contract – Customers with month-to-month contracts can leave easily. 
+    Offering discounts on long-term contracts may improve customer retention.
+
+2. Tenure – New customers may be more likely to leave. Better onboarding and customer 
+    support can help build loyalty.
+
+3. InternetService – Internet service quality affects customer satisfaction. 
+    Improving speed and reliability can help reduce churn.
+
+4. TotalCharges – This represents the total amount a customer has paid. The company can 
+    review customers' spending patterns and offer suitable plans to customers who feel their bills are too expensive.
+
+5. TenureGroup – This divides customers into groups based on how long they have stayed. 
+    The company can provide special offers to new customers and loyalty rewards to long-term customers.
+
+
+9. Business Conclusion
+
+Contract type is the most important feature in predicting customer churn in this model. 
+    The company should focus on attractive contract offers, better customer support, and
+    improved service quality to reduce customer loss.
+
+10. Final Conclusion
+
+Three machine learning models were compared using ROC-AUC. XGBoost achieved the highest 
+    ROC-AUC score of 0.8457. Feature importance analysis helped identify the main factors
+    associated with customer churn and provided useful business insights.

@@ -1,0 +1,67 @@
+Task 1: Data and EDA
+
+Project: Customer Churn Prediction
+
+1. Dataset
+
+- Dataset: Telco Customer Churn
+- Total Records: 7,043
+- Target Column: Churn
+- Total Features: 21
+
+2. Data Inspection
+
+- Loaded the Telco Customer Churn dataset.
+- Checked dataset shape and data types.
+- Checked missing values.
+- Converted TotalCharges into numeric format.
+- Checked duplicate records.
+- Checked target class balance.
+
+3. Train-Test Split
+
+The dataset was divided into training and testing sets.
+
+- Training Data: 5,634 rows (80%)
+- Testing Data: 1,409 rows (20%)
+- Number of Features: 21
+- Random State: 42
+
+The test dataset was kept separate and was not used during EDA or model development.
+
+4. Exploratory Data Analysis (EDA)
+
+Created five charts to understand customer churn:
+
+1. Churn Distribution
+2. Churn by Contract Type
+3. Churn by Internet Service
+4. Monthly Charges vs Churn
+5. Tenure vs Churn
+
+These charts help understand the relationship between customer features and churn.
+
+5. Assumptions
+
+- Churn is the target variable.
+- Yes indicates that the customer left the service.
+- No indicates that the customer continued the service.
+- Historical customer information is used for prediction.
+- The test dataset will remain untouched until final evaluation.
+
+6. Metric Selection
+
+Selected Metric: ROC-AUC
+
+Reason:
+ROC-AUC measures how well a model distinguishes between customers who churn and customers who do not churn.
+
+It is useful for imbalanced classification problems because it evaluates model performance across different classification thresholds.
+
+7. Conclusion
+
+Completed data loading, data inspection, preprocessing, train-test splitting and exploratory data analysis.
+
+Created five EDA charts and selected ROC-AUC as the optimisation metric.
+
+The dataset is ready for the next stage of customer churn prediction.
